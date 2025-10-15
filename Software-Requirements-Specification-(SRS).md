@@ -18,8 +18,10 @@
 | NFR1 | Usability | Super simple UI, no additional overhead |
 | NFR2 | Performance | Feed is generated lightning fast (<200ms) |
 
-## 4. User Interface (Optional, Small Sketch)
-- Main screen: Task list with "Add Task" and "Delete" buttons.
+## 4. User Interface
+Early sketch of the finished application.
+
+<img width="1159" height="1131" alt="image" src="https://github.com/user-attachments/assets/66c95db5-1441-4908-b1bc-a5fe26844b64" />
 
 
 ## 5. Future Enhancements (Optional)
