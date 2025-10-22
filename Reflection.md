@@ -50,7 +50,16 @@ _Surely the comments are helpful here?_
 
 #### Reflection on the chapter and how it has or has not affected my code
 
-About 4–6 sentences, include examples with screenshots from code, and use terms from the book.
+I wholeheartedly agree on enforcing formatting rules within a team. As a former product specialist working with documentation, I really value when information is streamlined (as in it doesn't matter who writes it, you can tell it belongs to team X by the style). Not only is it easier to read code across the team, it creates a kind of culture, I believe.
+
+Personally I try to properly indent and follow the max no of characters per line to keep a "vertical structure".
+
+`server.js`
+<img width="678" height="694" alt="image" src="https://github.com/user-attachments/assets/9d5fd864-c787-4b92-bf9e-065386d758c1" />
+
+`index.js`
+<img width="632" height="333" alt="image" src="https://github.com/user-attachments/assets/efd1d7ec-916d-4f94-a800-463dfb150909" />
+
 
 ---
 
@@ -58,7 +67,16 @@ About 4–6 sentences, include examples with screenshots from code, and use term
 
 #### Reflection on the chapter and how it has or has not affected my code
 
-About 4–6 sentences, include examples with screenshots from code, and use terms from the book.
+This is an area I really struggle with, I believe. Because I've historically mixed behavior and data like it's the wild west, I am used to creating confusing functions.
+
+Now, I tried to adress this as much as possible in the time frame of refactoring.
+`FeedRenderer` just takes data as input and then renders it, so it's a behavior (see screenshot in Chapter 10). Clearly I make the distinction between data and behavior here.
+
+However, I'm not at all happy with how the feed data is handled in relation to `FeedSorter`. In `index.js`, I’m passing feedData.arrayOutput directly into the sorter, which exposes the internal structure of feedData. This breaks encapsulation.
+
+I didn't have time to really think this aspect through and adhere to Law of Demeter and data/behavior distinction.
+<img width="593" height="106" alt="image" src="https://github.com/user-attachments/assets/c3c1ba96-03d7-4d45-8580-137408130e8b" />
+
 
 ---
 
@@ -74,7 +92,9 @@ About 4–6 sentences, include examples with screenshots from code, and use term
 
 #### Reflection on the chapter and how it has or has not affected my code
 
-About 4–6 sentences, include examples with screenshots from code, and use terms from the book.
+This was (is) something very new for me, and I didn't really have time to apply it even if I know understand the principle.
+
+I’ve started to separate some concerns — for example, I use `FeedManager` to isolate the backend fetch logic. However, due to poor design (I blame it on time management) I'm still leaking the internal structure of feed data retrieved by my L2 module, `rssh2tml` (`arrayOutput`, see Chapter 6 for reference). That creates tight coupling and would make it harder to change the feed parser. I should have wrapped them in an adapter as explained in the chapter.
 
 ---
 
