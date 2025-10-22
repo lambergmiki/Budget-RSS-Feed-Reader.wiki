@@ -18,7 +18,17 @@ In early stages I had a core function called `getContentFromBackend` which makes
 
 #### Reflection on the chapter and how it has or has not affected my code
 
-About 4–6 sentences, include examples with screenshots from code, and use terms from the book.
+As a natural process I still write big functions, usually in one place rather than modularized. However, once I get to refactoring and structuring my code, I now think...
+* they can and should to be smaller than the first version of themselves
+* **must be single responsibility if possible**...
+* ... to not include any side effects and have one level of abstraction
+
+Here is an excellent example where I break the single responsibility and side effect rules - I modify the actual response data, I don't just fetch. However, the simplicity of the solution justified the means, I believe.
+<img width="844" height="476" alt="image" src="https://github.com/user-attachments/assets/2359bbed-ad95-4de5-93e5-a08724f92007" />
+
+And here is instead a function which does exactly what it should do, I believe.
+<img width="616" height="292" alt="image" src="https://github.com/user-attachments/assets/aec971e0-2fda-4741-b037-7bc036d5b885" />
+
 
 ---
 
@@ -26,7 +36,13 @@ About 4–6 sentences, include examples with screenshots from code, and use term
 
 #### Reflection on the chapter and how it has or has not affected my code
 
-About 4–6 sentences, include examples with screenshots from code, and use terms from the book.
+I disagree with the author on this chapter, specifically because I don't feel like comments should always be a last resort.
+Many times I can think that the code is obvious to me, which is perhaps exactly why it should be commented too, because it forces me to explain it to the other person in English rather than code.
+
+I guess this can also lead to redundant comments, and sure, they might not be useful for small functions, but I'd rather have more explanations than necessary, than not having necessary explanations.
+
+_Surely the comments are helpful here?_
+<img width="836" height="464" alt="image" src="https://github.com/user-attachments/assets/9bbf5ad3-f5c8-4261-9c3c-ed6b44ec01fe" />
 
 ---
 
