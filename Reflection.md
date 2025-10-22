@@ -102,8 +102,14 @@ I’ve started to separate some concerns — for example, I use `FeedManager` to
 
 #### Reflection on the chapter and how it has or has not affected my code
 
-About 4–6 sentences, include examples with screenshots from code, and use terms from the book.
+Since the tests account for very little in the grading, I tried to do a clean but simple manual test suite unlike the automated tests I did in L2.
 
+While writing, I focused on checking small, individual behavior because the backend/frontend relationship confused me at times. It was constant checking of how a response is received, rendered in relation to navigation in the simple UI.
+It's been fairly unorganized, but then again, "**Fast, Independent, Repeatable, Self-validating, Timely**" is spot on. I've been able to test and code efficiently.
+
+I should mention all tests have always been one concept per test to narrow down any potential bugs/incorrect behavior.
+
+Refer to my `tests.md` for screenshots and test reports.
 ---
 
 ## Chapter 10 – Classes
